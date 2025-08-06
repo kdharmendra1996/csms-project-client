@@ -1,0 +1,64 @@
+/* Dark Mode Styles */
+
+::-webkit-scrollbar-button {
+  display: none;
+  height: 0;
+  width: 0;
+}
+
+/* Default scrollbar for Chrome, Safari, Edge */
+::-webkit-scrollbar {
+  width: 8px;
+  background-color: #eff6ff; /* Tailwind blue-100 */
+}
+
+::-webkit-scrollbar-track {
+  background: #eff6ff; /* Tailwind blue-100 */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #25eb4d; /* Tailwind blue-600 */
+  border-radius: 10px;
+  border: 2px solid #eff6ff; /* Padding effect */
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #25eb43 #eff6ff;
+}
+body.dark-mode {
+  --scrollbar-thumb-color: rgba(37, 99, 235, 0.6);  /* blue thumb */
+  --scrollbar-track-color: rgba(37, 99, 235, 0.2);  /* light blue track */
+}
+
+/* Custom Scrollbar Utility (.t-scrollbar) for dark mode */
+.d-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.d-scrollbar::-webkit-scrollbar-track {
+  background: var(--scrollbar-track-color);
+}
+
+.d-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-thumb-color);
+  border-radius: 4px;
+}
+
+.d-scrollbar {
+  scrollbar-color: var(--scrollbar-thumb-color) var(--scrollbar-track-color);
+  scrollbar-width: thin;
+}
+
+
+body.dark-mode {
+  background-color: #1e40af; /* Tailwind bg-blue-700 */
+  color: #dbeafe;            /* Tailwind text-blue-100 */
+}
+
+.header-dark {
+  background: linear-gradient(to right, #1e3a8a, #1e40af, #1d4ed8); /* blue-900, 800, 700 */
+  color: #dbeafe; /* blue-100 */
+  border: 1px solid #1d4ed8; /* border-blue-700 */
+}

@@ -1,0 +1,151 @@
+::-webkit-scrollbar-button {
+  display: none;
+  height: 0;
+  width: 0;
+}
+
+/* Default scrollbar for Chrome, Safari, Edge */
+::-webkit-scrollbar {
+  width: 8px;
+  background-color: #eff6ff; /* Tailwind blue-100 */
+}
+
+::-webkit-scrollbar-track {
+  background: #eff6ff; /* Tailwind blue-100 */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #0ab418; /* Tailwind green-600 */
+  border-radius: 10px;
+  border: 2px solid #eff6ff; /* Padding effect */
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #0ab418 #eff6ff;
+}
+
+body.light-mode {
+  --scrollbar-thumb-color: rgba(5, 196, 5, 0.6); /* translucent green */
+  --scrollbar-track-color: rgba(48, 237, 45, 0.2); /* lighter transparent green */
+}
+
+.t-scrollbar::-webkit-scrollbar {
+  width: 6px; /* better width for visibility */
+}
+
+.t-scrollbar::-webkit-scrollbar-track {
+  background-color: var(--scrollbar-track-color);
+}
+
+.t-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-thumb-color);
+  border-radius: 4px;
+}
+
+.t-scrollbar {
+  scrollbar-color: var(--scrollbar-thumb-color) var(--scrollbar-track-color);
+  scrollbar-width: thin;
+}
+
+
+
+body.light-mode {
+  background: #fff;
+  color: #098713;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+.header-light {
+  background: linear-gradient(to right, #87f3ac, #86efac, #08a642); /* green-200, 300, 400 */
+  color: #038223; /* green-900 */
+  border: 1px solid #86efac; /* border-green-300 */
+}
+:root {
+  --color-green-50:  #f0fdf4;
+  --color-green-100: #dcfce7;
+  --color-green-200: #bbf7d0;
+  --color-green-300: #86efac;
+  --color-green-400: #4ade80;
+}
+
+
+.page-layer-mode {
+  background: radial-gradient(circle at top left, #e2f0e9, #f8faf9, #ffffff);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(52, 211, 153, 0.2);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+
+
+/* ===== Typography ===== */
+.title-1 {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.title-2 {
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.t-1,.bg-green-600 {
+  color: #0ab418;
+}
+
+.heading-1 {
+  font-size: 1.5rem;
+  text-transform: capitalize;
+  font-weight: bold;
+  margin-top: 1.2rem;
+  margin-bottom: 1.2rem;
+}
+
+.green-1,
+.text-green-900 {
+  color: #058d11;
+  font-size: 11px;
+  text-transform: capitalize;
+}
+
+/* ===== Borders ===== */
+.border-green {
+  color: #0ab418;
+}
+
+/* ===== Icons ===== */
+.icons-1 {
+  color: #0ab418;
+}
+
+/* ===== Background Colors ===== */
+.bg-green-1 {
+  background: #06b014;
+}
+
+/* ===== Utility Colors ===== */
+.h-green {
+  color: #06b014;
+}
+
+
+
+/* ===== Neumorphic Shadows ===== */
+.shadow-neumorph-light {
+  box-shadow:
+    5px 5px 10px #cbd4e7,
+    -5px -5px 10px #ffffff;
+}
+
+.shadow-neumorph-dark {
+  box-shadow:
+    5px 5px 10px #26355a,
+    -5px -5px 10px #0b0e18;
+}
+
+
